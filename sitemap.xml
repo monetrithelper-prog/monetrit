@@ -1,17 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://monetrir.github.io/monetrit/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <loc>https://monetrit-xh2ode8quo6.qoder.website/</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  <!-- GitHub Pages: замените блок выше на этот, вписав свой ник:
-  <url>
-    <loc>https://USERNAME.github.io/monetrit/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  -->
 </urlset>

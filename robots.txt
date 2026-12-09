@@ -1,9 +1,4 @@
 User-agent: *
 Allow: /
 
-# Текущий адрес сайта:
-Sitemap: https://monetrir.github.io/monetrit/sitemap.xml
-
-# GitHub Pages — впишите свой ник, раскомментируйте,
-# а строку Sitemap выше удалите:
-# Sitemap: https://USERNAME.github.io/monetrit/sitemap.xml
+Sitemap: https://monetrit-xh2ode8quo6.qoder.website/sitemap.xml

@@ -1,5 +1,5 @@
 /* Монетрит service worker: офлайн-оболочка и быстрые повторные загрузки */
-const CACHE = 'monetrit-v16';
+const CACHE = 'monetrit-v11';
 const SHELL = [
   './',
   'index.html',
